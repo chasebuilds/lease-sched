@@ -240,6 +240,11 @@ cases, CSV formula-injection guards, xlsx round trips and a CLI run in a path wi
 - One modification per lease per month; modifications on exempt leases are rejected.
 - The report and workbook are built for a few hundred leases, not tens of thousands.
 
+## Related projects
+
+- [fixed-assets](https://github.com/chasebuilds/fixed-assets): fixed asset register and depreciation
+- [je-testing](https://github.com/chasebuilds/je-testing): journal entry testing for audit
+
 ## License
 
 MIT, see `LICENSE`.
