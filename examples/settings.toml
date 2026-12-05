@@ -1,0 +1,43 @@
+# lease-sched settings (synthetic example)
+[general]
+standard = "asc842"          # "asc842" or "ifrs16"
+reporting_period = "2026-12"
+currency = "USD"
+entity = "Example Entity"
+
+[classification]
+# Common practice thresholds, not rules. Change them to your policy.
+term_threshold = 0.75   # lease term / remaining economic life
+pv_threshold = 0.90     # PV of lease payments / fair value
+
+[asc842]
+short_term_election = true
+
+[ifrs16]
+short_term_exemption = true
+low_value_threshold = 5000
+
+[accounts]
+rou_asset = "1610 Right-of-use asset"
+lease_liability = "2610 Lease liability"
+cash = "1000 Cash"
+
+[[modifications]]
+lease_id = "L-003"
+effective = "2026-04-01"
+kind = "modify"
+extend_months = 24
+new_rate_pct = "7.25"
+
+[[modifications]]
+lease_id = "L-011"
+effective = "2026-06-01"
+kind = "modify"
+new_payment = "9788"
+new_rate_pct = "7.00"
+
+[[modifications]]
+lease_id = "L-006"
+effective = "2026-08-01"
+kind = "terminate"
+termination_payment = "10875"

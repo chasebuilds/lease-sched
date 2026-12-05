@@ -1,0 +1,25 @@
+lease_id,description,asset_class,commencement,term_months,payment,frequency,timing,escalation_pct,free_rent_months,idc,incentives,prepaid_rent,discount_rate_pct,classification,transfer_ownership,purchase_option_certain,specialized,economic_life_months,fair_value
+L-001,Delivery van 07,Vehicle,2024-02-01,36,950.00,monthly,arrears,0.00,0,0.00,0.00,0.00,5.00,auto,false,false,false,96,32832.00
+L-002,Office suite 410,Office,2022-03-01,60,4600.00,monthly,advance,3.00,0,1750.00,13500.00,4600.00,5.00,auto,false,false,false,,
+L-003,Distribution bay A,Warehouse,2025-05-01,120,20900.00,monthly,advance,3.50,3,250.00,0.00,20900.00,5.75,auto,false,false,false,,
+L-004,Pool car 3,Vehicle,2022-10-01,48,875.00,monthly,arrears,0.00,0,0.00,0.00,0.00,5.75,auto,true,false,false,96,30240.00
+L-005,Laptop fleet,IT,2023-12-01,24,2725.00,quarterly,advance,0.00,0,0.00,0.00,0.00,6.25,auto,false,false,false,48,20928.00
+L-006,Floor scrubber,Equipment,2024-11-01,60,3625.00,monthly,arrears,0.00,0,0.00,0.00,0.00,8.50,auto,false,false,false,84,243600.00
+L-007,Distribution bay A,Warehouse,2025-09-01,60,12225.00,monthly,advance,3.50,2,4000.00,10500.00,0.00,6.50,auto,false,false,false,,
+L-008,Server rack lease,IT,2022-08-01,24,8050.00,quarterly,arrears,0.00,0,0.00,0.00,0.00,5.75,auto,false,false,false,48,170016.00
+L-009,CNC router,Equipment,2022-03-01,48,5175.00,monthly,advance,0.00,0,0.00,0.00,0.00,7.00,auto,false,false,false,84,198720.00
+L-010,Network switches,IT,2022-05-01,36,2675.00,quarterly,arrears,0.00,0,0.00,0.00,0.00,5.00,auto,false,false,false,48,35952.00
+L-011,Office suite 410,Office,2025-06-01,84,10875.00,monthly,advance,3.00,3,5250.00,14500.00,0.00,5.00,auto,false,false,false,,
+L-012,Packaging line,Equipment,2023-02-01,36,2725.00,monthly,advance,0.00,0,0.00,0.00,0.00,8.50,auto,false,true,false,84,130800.00
+L-013,Floor scrubber,Equipment,2024-12-01,48,2675.00,monthly,arrears,0.00,0,0.00,0.00,0.00,6.50,auto,false,false,false,84,128400.00
+L-014,Service truck 12,Vehicle,2026-09-01,60,750.00,monthly,advance,0.00,0,0.00,0.00,0.00,5.75,auto,true,false,false,96,32400.00
+L-015,Distribution bay A,Warehouse,2024-08-01,60,21075.00,monthly,advance,3.00,2,0.00,17000.00,0.00,7.00,auto,false,false,false,,
+L-016,Overflow warehouse,Warehouse,2026-07-01,120,19175.00,monthly,advance,3.50,0,3500.00,0.00,0.00,7.75,auto,false,false,false,,
+L-017,Floor scrubber,Equipment,2024-02-01,48,1550.00,monthly,advance,0.00,0,0.00,0.00,0.00,5.00,auto,false,false,false,84,163680.00
+L-018,Forklift 4,Equipment,2022-08-01,36,3075.00,monthly,advance,0.00,0,0.00,0.00,0.00,5.75,auto,false,false,false,84,118080.00
+L-019,Box truck 2,Vehicle,2022-02-01,60,500.00,monthly,advance,0.00,0,0.00,0.00,0.00,6.50,auto,false,false,false,96,21600.00
+L-020,Network switches,IT,2024-07-01,36,3050.00,quarterly,arrears,0.00,0,0.00,0.00,0.00,8.50,auto,false,false,false,48,23424.00
+L-021,Forklift 4,Equipment,2023-08-01,48,1425.00,monthly,arrears,0.00,0,0.00,0.00,0.00,6.50,auto,false,false,false,84,68400.00
+L-022,Copier 2F,Copier,2024-10-01,36,75.00,monthly,arrears,0.00,0,0.00,0.00,0.00,4.25,auto,false,false,false,72,4600.00
+L-023,Seasonal storage unit,Storage,2025-06-01,12,1375.00,monthly,arrears,0.00,0,0.00,0.00,0.00,6.50,auto,false,false,false,,
+L-024,Laptop fleet,IT,2022-11-01,36,6050.00,quarterly,arrears,0.00,0,0.00,0.00,0.00,7.00,auto,false,false,false,48,58080.00
