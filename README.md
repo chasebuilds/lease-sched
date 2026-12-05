@@ -244,6 +244,7 @@ cases, CSV formula-injection guards, xlsx round trips and a CLI run in a path wi
 
 - [fixed-assets](https://github.com/chasebuilds/fixed-assets): fixed asset register and depreciation
 - [je-testing](https://github.com/chasebuilds/je-testing): journal entry testing for audit
+- [loan-amort](https://github.com/chasebuilds/loan-amort): loan amortization schedules and covenant tests
 
 ## License
 
